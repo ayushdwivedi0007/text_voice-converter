@@ -1,0 +1,19 @@
+{
+  "name": "text_voice-converter",
+  "archive": {
+    "fileName": "text_voice-converter-master.zip",
+    "rootDirectory": "text_voice-converter-master/",
+    "mimeType": "application/zip",
+    "compressedSizeBytes": 1257,
+    "uncompressedSizeBytes": 2520,
+    "entryCount": 2
+  },
+  "files": [
+    {
+      "path": "text_voice-converter-master/text_voice_converter.py",
+      "type": "python_script",
+      "sizeBytes": 2520
+    }
+  ],
+  "description": "Text-to-voice conversion repository containing a standalone Python script."
+}
